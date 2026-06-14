@@ -1,0 +1,21 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# editor folders
+.vscode/
+.idea/
+
+# temporary swap files
+*.swp
+*.swo
+
+# logs
+*.log
+
+# terminal recordings
+*.cast
+
+# accidental build artifacts
+*.out
+*.tmp
